@@ -1,0 +1,8 @@
+{
+  "name": "GeminiStrike: 3D Tactical",
+  "description": "A high-performance 3D first-person shooter inspired by Standoff, featuring real-time AI commentary powered by Gemini, tactical movement, and target-based gameplay.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
